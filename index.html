@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feix Florestal - Compra de Eucalipto no Rio Grande do Sul</title>
+    <meta name="description" content="Feix Florestal: do campo à indústria, com respeito e tecnologia. Compra de florestas de eucalipto no RS com manejo sustentável e tecnologia de ponta.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .hero {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2076&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .gallery-item {
+            transition: all 0.3s ease;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.03);
+        }
+        
+        .map-container {
+            overflow: hidden;
+            padding-bottom: 56.25%;
+            position: relative;
+            height: 0;
+        }
+        
+        .map-container iframe {
+            left: 0;
+            top: 0;
+            height: 100%;
+            width: 100%;
+            position: absolute;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased text-gray-800">
+    <!-- Header/Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="https://via.placeholder.com/50" alt="Feix Florestal Logo" class="h-12 mr-3">
+                <h1 class="text-xl font-bold text-green-800">FEIX FLORESTAL</h1>
+            </div>
+            
+            <nav class="hidden md:flex space-x-8">
+                <a href="#home" class="text-green-700 hover:text-green-600 font-medium">Início</a>
+                <a href="#about" class="text-gray-600 hover:text-green-600 font-medium">Sobre Nós</a>
+                <a href="#services" class="text-gray-600 hover:text-green-600 font-medium">Serviços</a>
+                <a href="#gallery" class="text-gray-600 hover:text-green-600 font-medium">Galeria</a>
+                <a href="#sustainability" class="text-gray-600 hover:text-green-600 font-medium">Sustentabilidade</a>
+                <a href="#contact" class="text-gray-600 hover:text-green-600 font-medium">Contato</a>
+            </nav>
+            
+            <button class="md:hidden text-gray-600" id="mobile-menu-button">
+                <i class="fas fa-bars text-2xl"></i>
+            </button>
+        </div>
+        
+        <!-- Mobile menu -->
+        <div class="md:hidden hidden bg-white shadow-lg" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-gray-600 hover:text-green-600">Início</a>
+                <a href="#about" class="block px-3 py-2 text-gray-600 hover:text-green-600">Sobre Nós</a>
+                <a href="#services" class="block px-3 py-2 text-gray-600 hover:text-green-600">Serviços</a>
+                <a href="#gallery" class="block px-3 py-2 text-gray-600 hover:text-green-600">Galeria</a>
+                <a href="#sustainability" class="block px-3 py-2 text-gray-600 hover:text-green-600">Sustentabilidade</a>
+                <a href="#contact" class="block px-3 py-2 text-gray-600 hover:text-green-600">Contato</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero text-white py-20 md:py-32">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-3xl md:text-5xl font-bold mb-6">FEIX FLORESTAL</h1>
+            <p class="text-xl md:text-2xl mb-8 font-light">Do campo à indústria, com respeito e tecnologia</p>
+            <p class="max-w-2xl mx-auto text-lg mb-10">Especializada na compra de florestas de eucalipto no Rio Grande do Sul, unindo tecnologia de ponta com manejo sustentável para maximizar o valor da sua floresta.</p>
+            <a href="#contact" class="bg-green-700 hover:bg-green-600 text-white font-bold py-3 px-8 rounded-full transition duration-300 inline-block">
+                QUER NEGOCIAR SUA FLORESTA?
+            </a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-green-800 mb-4">SOBRE NÓS</h2>
+                <div class="w-20 h-1 bg-green-600 mx-auto"></div>
+            </div>
+            
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <img src="https://images.unsplash.com/photo-1605000797499-95a51c5269ae?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2071&q=80" alt="Equipe Feix Florestal" class="rounded-lg shadow-lg w-full">
+                </div>
+                
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">Nossa História</h3>
+                    <p class="text-gray-600 mb-4">Fundada na região central do Rio Grande do Sul, a Feix Florestal nasceu da paixão pelo campo e pelo desenvolvimento sustentável do setor florestal. Com anos de experiência no mercado, nos tornamos referência na compra de florestas de eucalipto na região.</p>
+                    
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4 mt-6">Missão e Valores</h3>
+                    <p class="text-gray-600 mb-4">Nossa missão é conectar produtores rurais ao mercado de madeira com transparência, tecnologia e respeito ao meio ambiente. Acreditamos em relações duradouras baseadas na confiança e no benefício mútuo.</p>
+                    
+                    <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="flex items-start">
+                            <div class="bg-green-100 p-2 rounded-full mr-3">
+                                <i class="fas fa-check-circle text-green-600"></i>
+                            </div>
+                            <p class="text-gray-700">Tecnologia de ponta em todas as operações</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-green-100 p-2 rounded-full mr-3">
+                                <i class="fas fa-check-circle text-green-600"></i>
+                            </div>
+                            <p class="text-gray-700">Relações transparentes com produtores</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-green-100 p-2 rounded-full mr-3">
+                                <i class="fas fa-check-circle text-green-600"></i>
+                            </div>
+                            <p class="text-gray-700">Manejo florestal responsável</p>
+                        </div>
+                        <div class="flex items-start">
+                            <div class="bg-green-100 p-2 rounded-full mr-3">
+                                <i class="fas fa-check-circle text-green-600"></i>
+                            </div>
+                            <p class="text-gray-700">Logística eficiente e especializada</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-green-800 mb-4">NOSSOS SERVIÇOS</h2>
+                <div class="w-20 h-1 bg-green-600 mx-auto"></div>
+                <p class="max-w-2xl mx-auto text-gray-600 mt-4">Oferecemos soluções completas para a comercialização de sua floresta de eucalipto, desde a avaliação até o transporte final.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="service-card bg-gray-50 rounded-lg overflow-hidden shadow-md p-6 transition duration-300">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-tree text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Avaliação de Florestas</h3>
+                    <p class="text-gray-600 text-center">Realizamos avaliações precisas de sua floresta de eucalipto, considerando idade, densidade, qualidade e localização para oferecer a melhor proposta comercial.</p>
+                </div>
+                
+                <div class="service-card bg-gray-50 rounded-lg overflow-hidden shadow-md p-6 transition duration-300">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-tractor text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Colheita Mecanizada</h3>
+                    <p class="text-gray-600 text-center">Utilizamos equipamentos de última geração como a colheitadeira Komatsu PC200F e Forwarder para garantir eficiência e minimizar impactos ambientais durante a colheita.</p>
+                </div>
+                
+                <div class="service-card bg-gray-50 rounded-lg overflow-hidden shadow-md p-6 transition duration-300">
+                    <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                        <i class="fas fa-truck text-green-600 text-2xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold text-center mb-3">Transporte Rodoviário</h3>
+                    <p class="text-gray-600 text-center">Contamos com frota própria e parceiros especializados para garantir que sua madeira chegue ao destino final com segurança e dentro dos prazos acordados.</p>
+                </div>
+            </div>
+            
+            <div class="mt-12 bg-green-700 rounded-lg p-8 text-white">
+                <div class="flex flex-col md:flex-row items-center">
+                    <div class="md:w-2/3 mb-6 md:mb-0">
+                        <h3 class="text-2xl font-bold mb-3">Quer negociar sua floresta?</h3>
+                        <p class="text-green-100">Entre em contato conosco para uma avaliação sem compromisso e descubra o valor real da sua floresta de eucalipto.</p>
+                    </div>
+                    <div class="md:w-1/3 text-center md:text-right">
+                        <a href="#contact" class="bg-white text-green-700 hover:bg-gray-100 font-bold py-3 px-6 rounded-full transition duration-300 inline-block">
+                            ENTRE EM CONTATO
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-green-800 mb-4">GALERIA</h2>
+                <div class="w-20 h-1 bg-green-600 mx-auto"></div>
+                <p class="max-w-2xl mx-auto text-gray-600 mt-4">Conheça nosso trabalho através de imagens reais de nossas operações no Rio Grande do Sul.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="gallery-item rounded-lg overflow-hidden shadow-md">
+                    <img src="https://images.unsplash.com/photo-1598971861713-54ad16a7e72d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1887&q=80" alt="Colheitadeira Komatsu" class="w-full h-64 object-cover">
+                    <div class="p-4 bg-white">
+                        <p class="text-gray-700 font-medium">Colheitadeira Komatsu PC200F em operação</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item rounded-lg overflow-hidden shadow-md">
+                    <img src="https://images.unsplash.com/photo-1511497584788-876760111969?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1932&q=80" alt="Floresta de Eucalipto" class="w-full h-64 object-cover">
+                    <div class="p-4 bg-white">
+                        <p class="text-gray-700 font-medium">Floresta de eucalipto no Rio Grande do Sul</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item rounded-lg overflow-hidden shadow-md">
+                    <img src="https://images.unsplash.com/photo-1605007493699-af65885f6bb7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1887&q=80" alt="Forwarder em operação" class="w-full h-64 object-cover">
+                    <div class="p-4 bg-white">
+                        <p class="text-gray-700 font-medium">Forwarder realizando o baldeio da madeira</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item rounded-lg overflow-hidden shadow-md">
+                    <img src="https://images.unsplash.com/photo-1605559421013-9a5dcde8a6d3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1887&q=80" alt="Transporte de madeira" class="w-full h-64 object-cover">
+                    <div class="p-4 bg-white">
+                        <p class="text-gray-700 font-medium">Transporte especializado de toras</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item rounded-lg overflow-hidden shadow-md">
+                    <img src="https://images.unsplash.com/photo-1605559421013-ffec33d9e7d3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1887&q=80" alt="Equipe de campo" class="w-full h-64 object-cover">
+                    <div class="p-4 bg-white">
+                        <p class="text-gray-700 font-medium">Nossa equipe especializada em ação</p>
+                    </div>
+                </div>
+                
+                <div class="gallery-item rounded-lg overflow-hidden shadow-md">
+                    <img src="https://images.unsplash.com/photo-1605559421013-9a5dcde8a6d3?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1887&q=80" alt="Visão aérea" class="w-full h-64 object-cover">
+                    <div class="p-4 bg-white">
+                        <p class="text-gray-700 font-medium">Visão aérea de nossas operações</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sustainability Section -->
+    <section id="sustainability" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-green-800 mb-4">SUSTENTABILIDADE</h2>
+                <div class="w-20 h-1 bg-green-600 mx-auto"></div>
+                <p class="max-w-2xl mx-auto text-gray-600 mt-4">Compromisso com o desenvolvimento sustentável e o manejo responsável dos recursos florestais.</p>
+            </div>
+            
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <img src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Sustentabilidade" class="rounded-lg shadow-lg w-full">
+                </div>
+                
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-4">Manejo Florestal Sustentável</h3>
+                    <p class="text-gray-600 mb-4">Na Feix Florestal, acreditamos que é possível conciliar produção e preservação. Por isso, adotamos práticas de manejo que garantem a renovação das florestas e a manutenção da biodiversidade.</p>
+                    
+                    <div class="space-y-4 mt-6">
+                        <div class="flex items-start">
+                            <div class="bg-green-100 p-2 rounded-full mr-3">
+                                <i class="fas fa-leaf text-green-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Preservação de Áreas Naturais</h4>
+                                <p class="text-gray-600">Respeitamos e mantemos as Áreas de Preservação Permanente (APPs) e Reservas Legais em todas as propriedades.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-green-100 p-2 rounded-full mr-3">
+                                <i class="fas fa-recycle text-green-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Ciclo Sustentável</h4>
+                                <p class="text-gray-600">O eucalipto é uma cultura renovável que absorve CO2 durante seu crescimento, contribuindo para a redução de gases do efeito estufa.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-green-100 p-2 rounded-full mr-3">
+                                <i class="fas fa-water text-green-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Proteção de Recursos Hídricos</h4>
+                                <p class="text-gray-600">Nossas técnicas de colheita minimizam a compactação do solo e protegem os cursos d'água.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start">
+                            <div class="bg-green-100 p-2 rounded-full mr-3">
+                                <i class="fas fa-certificate text-green-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-semibold text-gray-800">Conformidade Legal</h4>
+                                <p class="text-gray-600">Todas nossas operações seguem rigorosamente a legislação ambiental brasileira e as melhores práticas do setor.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-green-800 mb-4">CONTATO</h2>
+                <div class="w-20 h-1 bg-green-600 mx-auto"></div>
+                <p class="max-w-2xl mx-auto text-gray-600 mt-4">Entre em contato conosco para mais informações ou para solicitar uma avaliação de sua floresta.</p>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row gap-8">
+                <div class="lg:w-1/2 bg-white p-8 rounded-lg shadow-md">
+                    <h3 class="text-2xl font-semibold text-gray-800 mb-6">Envie sua mensagem</h3>
+                    <form id="contact-form" class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-gray-700 mb-1">Nome Completo</label>
+                            <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+                        </div>
+                        
+                        <div>
+                            <label for="email" class="block text-gray-700 mb-1">E-mail</label>
+                            <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+                        </div>
+                        
+                        <div>
+                            <label for="phone" class="block text-gray-700 mb-1">Telefone</label>
+                            <input type="tel" id="phone" name="phone" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500">
+                        </div>
+                        
+                        <div>
+                            <label for="message" class="block text-gray-700 mb-1">Mensagem</label>
+                            <textarea id="message" name="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-green-500"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="bg-green-700 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-md transition duration-300 w-full">
+                            ENVIAR MENSAGEM
+                        </button>
+                    </form>
+                </div>
+                
+                <div class="lg:w-1/2 space-y-6">
+                    <div class="bg-white p-8 rounded-lg shadow-md">
+                        <h3 class="text-2xl font-semibold text-gray-800 mb-4">Informações de Contato</h3>
+                        
+                        <div class="space-y-4">
+                            <div class="flex items-start">
+                                <div class="bg-green-100 p-2 rounded-full mr-3">
+                                    <i class="fas fa-map-marker-alt text-green-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Endereço</h4>
+                                    <p class="text-gray-600">Rua Exemplo, 123 - Centro<br>Santa Maria - RS, 97010-000</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-green-100 p-2 rounded-full mr-3">
+                                    <i class="fas fa-phone-alt text-green-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Telefone</h4>
+                                    <p class="text-gray-600">(55) 99999-9999</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-green-100 p-2 rounded-full mr-3">
+                                    <i class="fas fa-envelope text-green-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">E-mail</h4>
+                                    <p class="text-gray-600">contato@feixflorestal.com.br</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-green-100 p-2 rounded-full mr-3">
+                                    <i class="fas fa-clock text-green-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Horário de Atendimento</h4>
+                                    <p class="text-gray-600">Segunda a Sexta: 8h às 18h<br>Sábado: 8h às 12h</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+                        <div class="map-container">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3465.715129263843!2d-53.80738592436768!3d-29.68380031642099!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9503cb6e6de78d07%3A0x9e4c8b1d7e0d91b1!2sSanta%20Maria%2C%20RS!5e0!3m2!1spt-BR!2sbr!4v1689874323456!5m2!1spt-BR!2sbr" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-green-900 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-6 md:mb-0">
+                    <div class="flex items-center">
+                        <img src="https://via.placeholder.com/50" alt="Feix Florestal Logo" class="h-12 mr-3">
+                        <h2 class="text-xl font-bold">FEIX FLORESTAL</h2>
+                    </div>
+                    <p class="mt-2 text-green-200">Do campo à indústria, com respeito e tecnologia.</p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-green-200 hover:text-white">
+                        <i class="fab fa-facebook-f text-xl"></i>
+                    </a>
+                    <a href="#" class="text-green-200 hover:text-white">
+                        <i class="fab fa-instagram text-xl"></i>
+                    </a>
+                    <a href="#" class="text-green-200 hover:text-white">
+                        <i class="fab fa-linkedin-in text-xl"></i>
+                    </a>
+                    <a href="#" class="text-green-200 hover:text-white">
+                        <i class="fab fa-youtube text-xl"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="border-t border-green-800 mt-8 pt-6 text-center text-green-300">
+                <p>&copy; 2023 Feix Florestal. Todos os direitos reservados.</p>
+                <p class="mt-2 text-sm">Desenvolvido com tecnologia e sustentabilidade.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" class="fixed bottom-6 right-6 bg-green-700 text-white p-3 rounded-full shadow-lg hidden">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+        
+        // Back to top button
+        const backToTopButton = document.getElementById('back-to-top');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.remove('hidden');
+            } else {
+                backToTopButton.classList.add('hidden');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+        
+        // Form submission
+        const contactForm = document.getElementById('contact-form');
+        
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            
+            // Here you would typically send the form data to a server
+            // For this example, we'll just show an alert
+            alert('Obrigado por sua mensagem! Entraremos em contato em breve.');
+            contactForm.reset();
+        });
+    </script>
+</body>
+</html>
